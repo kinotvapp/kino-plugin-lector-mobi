@@ -1,0 +1,16 @@
+{
+  "state": {
+    "view": "toc",
+    "key": "gb:1",
+    "title": "Primer libro",
+    "fs": 0,
+    "p": 0,
+    "found": [
+      {
+        "p": 7,
+        "t": "Párrafo número 7 del primer libro, con texto suficiente para llenar una página entera de l"
+      }
+    ],
+    "v": 1
+  }
+}

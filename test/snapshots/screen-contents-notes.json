@@ -1,0 +1,84 @@
+{
+  "type": "Scaffold",
+  "onBack": "closeToc",
+  "appBar": {
+    "type": "AppBar",
+    "key": "barToc",
+    "mergeWithKinoBar": true,
+    "dense": true,
+    "leading": {
+      "type": "IconButton",
+      "key": "backToc",
+      "icon": "arrow_back",
+      "labelText": "Volver al libro",
+      "labelTextEn": "Back to the book",
+      "onPressed": "closeToc"
+    },
+    "title": {
+      "type": "TabBar",
+      "key": "tocTabs",
+      "value": "notes",
+      "onChanged": "tocTab",
+      "tabs": [
+        {
+          "value": "chapters",
+          "label": "Capítulos",
+          "labelEn": "Chapters"
+        },
+        {
+          "value": "marks",
+          "label": "Marcadores",
+          "labelEn": "Bookmarks"
+        },
+        {
+          "value": "notes",
+          "label": "Notas",
+          "labelEn": "Notes"
+        },
+        {
+          "value": "find",
+          "label": "Buscar",
+          "labelEn": "Search"
+        }
+      ]
+    }
+  },
+  "body": {
+    "type": "SingleChildScrollView",
+    "key": "tocScroll",
+    "children": [
+      {
+        "type": "Column",
+        "key": "tocColnotes",
+        "children": [
+          {
+            "type": "text",
+            "key": "noteHint",
+            "text": "Toca una nota para ir a su página. Mantén pulsada una para borrarla.",
+            "textEn": "Tap a note to go to its page. Press and hold one to delete it.",
+            "style": "caption",
+            "color": "muted",
+            "padding": 16
+          },
+          {
+            "type": "ListTile",
+            "key": "nt8",
+            "title": "Una nota",
+            "titleEn": "Una nota",
+            "subtitle": "Página 2 de 7",
+            "subtitleEn": "Page 2 of 7",
+            "dense": true,
+            "onTap": {
+              "event": "goP",
+              "arg": "8"
+            },
+            "onLongPress": {
+              "event": "noteDel",
+              "arg": "8"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "lib4": "{\"gb:1\":{\"title\":\"Primer libro\",\"n\":41,\"sz\":3600,\"fav\":true,\"cat\":\"Novela\",\"last\":2000,\"cached\":true},\"ia:libro-b\":{\"title\":\"Libro B\",\"n\":2,\"sz\":20,\"fav\":false,\"cat\":\"\",\"last\":3000,\"cached\":true},\"gb:2\":{\"title\":\"Sin texto\",\"n\":12,\"sz\":0,\"fav\":false,\"cat\":\"\",\"last\":4000,\"cached\":false},\"gb:3\":{\"title\":\"Antiguo\",\"n\":9,\"sz\":900,\"fav\":false,\"cat\":\"\",\"last\":1000,\"cached\":true}}",
+  "pos4:gb:1": "10",
+  "pos4:gb:2": "6",
+  "bm4:gb:1": "[{\"p\":5,\"t\":\"Marcador\"}]",
+  "nt4:gb:1": "[{\"p\":8,\"t\":\"Una nota\"}]",
+  "nt4:gb:2": "[{\"p\":3,\"t\":\"Nota sin texto\"}]"
+}

@@ -1,0 +1,84 @@
+{
+  "type": "Scaffold",
+  "onBack": "closeToc",
+  "appBar": {
+    "type": "AppBar",
+    "key": "barToc",
+    "mergeWithKinoBar": true,
+    "dense": true,
+    "leading": {
+      "type": "IconButton",
+      "key": "backToc",
+      "icon": "arrow_back",
+      "labelText": "Volver al libro",
+      "labelTextEn": "Back to the book",
+      "onPressed": "closeToc"
+    },
+    "title": {
+      "type": "TabBar",
+      "key": "tocTabs",
+      "value": "marks",
+      "onChanged": "tocTab",
+      "tabs": [
+        {
+          "value": "chapters",
+          "label": "Capítulos",
+          "labelEn": "Chapters"
+        },
+        {
+          "value": "marks",
+          "label": "Marcadores",
+          "labelEn": "Bookmarks"
+        },
+        {
+          "value": "notes",
+          "label": "Notas",
+          "labelEn": "Notes"
+        },
+        {
+          "value": "find",
+          "label": "Buscar",
+          "labelEn": "Search"
+        }
+      ]
+    }
+  },
+  "body": {
+    "type": "SingleChildScrollView",
+    "key": "tocScroll",
+    "children": [
+      {
+        "type": "Column",
+        "key": "tocColmarks",
+        "children": [
+          {
+            "type": "text",
+            "key": "markHint",
+            "text": "Mantén pulsado un marcador para borrarlo.",
+            "textEn": "Press and hold a bookmark to delete it.",
+            "style": "caption",
+            "color": "muted",
+            "padding": 16
+          },
+          {
+            "type": "ListTile",
+            "key": "bm5",
+            "title": "Marcador",
+            "titleEn": "Marcador",
+            "subtitle": "Página 1 de 7",
+            "subtitleEn": "Page 1 of 7",
+            "dense": true,
+            "onTap": {
+              "event": "goP",
+              "arg": "5"
+            },
+            "onLongPress": {
+              "event": "markDel",
+              "arg": "5"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

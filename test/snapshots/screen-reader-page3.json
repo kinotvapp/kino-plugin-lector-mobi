@@ -1,0 +1,211 @@
+{
+  "type": "Scaffold",
+  "onBack": "lib",
+  "appBar": {
+    "type": "AppBar",
+    "key": "barRead",
+    "mergeWithKinoBar": true,
+    "dense": true,
+    "title": "Primer libro · Capítulo 1",
+    "titleEn": "Primer libro · Capítulo 1",
+    "leading": {
+      "type": "IconButton",
+      "key": "backRead",
+      "icon": "arrow_back",
+      "labelText": "Biblioteca",
+      "labelTextEn": "Library",
+      "onPressed": "lib"
+    },
+    "actions": [
+      {
+        "type": "IconButton",
+        "key": "mark",
+        "icon": "bookmark",
+        "selected": false,
+        "labelText": "Poner un marcador",
+        "labelTextEn": "Add a bookmark",
+        "onPressed": "mark"
+      },
+      {
+        "type": "IconButton",
+        "key": "note",
+        "icon": "edit",
+        "selected": false,
+        "labelText": "Escribir una nota en esta página",
+        "labelTextEn": "Write a note on this page",
+        "onPressed": "noteOpen"
+      },
+      {
+        "type": "IconButton",
+        "key": "bookMenuBtn",
+        "icon": "more_vert",
+        "labelText": "Favorito y categoría",
+        "labelTextEn": "Favourite and category",
+        "onPressed": {
+          "event": "bookMenu",
+          "arg": "gb:1"
+        }
+      },
+      {
+        "type": "IconButton",
+        "key": "toc",
+        "icon": "list",
+        "labelText": "Contenido, marcadores, notas y búsqueda",
+        "labelTextEn": "Contents, bookmarks, notes and search",
+        "onPressed": "toc"
+      }
+    ]
+  },
+  "body": {
+    "type": "Column",
+    "key": "readBody",
+    "fill": true,
+    "onSwipeLeft": {
+      "event": "nav",
+      "arg": "next"
+    },
+    "onSwipeRight": {
+      "event": "nav",
+      "arg": "prev"
+    },
+    "children": [
+      {
+        "type": "SingleChildScrollView",
+        "key": "text2",
+        "flex": 1,
+        "zoom": true,
+        "children": [
+          {
+            "type": "Column",
+            "key": "blocks",
+            "gap": 12,
+            "padding": {
+              "compact": 16,
+              "medium": 24,
+              "expanded": 32
+            },
+            "children": [
+              {
+                "type": "text",
+                "key": "para0",
+                "text": "Párrafo número 13 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "textEn": "Párrafo número 13 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "style": "p"
+              },
+              {
+                "type": "text",
+                "key": "para1",
+                "text": "Párrafo número 14 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "textEn": "Párrafo número 14 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "style": "p"
+              },
+              {
+                "type": "text",
+                "key": "para2",
+                "text": "Párrafo número 15 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "textEn": "Párrafo número 15 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "style": "p"
+              },
+              {
+                "type": "text",
+                "key": "para3",
+                "text": "Párrafo número 16 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "textEn": "Párrafo número 16 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "style": "p"
+              },
+              {
+                "type": "text",
+                "key": "para4",
+                "text": "Párrafo número 17 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "textEn": "Párrafo número 17 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "style": "p"
+              },
+              {
+                "type": "text",
+                "key": "para5",
+                "text": "Párrafo número 18 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "textEn": "Párrafo número 18 del primer libro, con texto suficiente para llenar una página entera de lectura.",
+                "style": "p"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Column",
+        "key": "controls",
+        "padding": 12,
+        "gap": 4,
+        "children": [
+          {
+            "type": "Slider",
+            "key": "jump",
+            "min": 0,
+            "max": 6,
+            "step": 1,
+            "value": 2,
+            "onChanged": "jump",
+            "labelText": "Página 3 de 7 · 33 %",
+            "labelTextEn": "Page 3 of 7 · 33 %"
+          },
+          {
+            "type": "Row",
+            "key": "steps",
+            "mainAxisAlignment": "center",
+            "gap": 16,
+            "children": [
+              {
+                "type": "IconButton",
+                "key": "fontDown",
+                "icon": "remove",
+                "labelText": "Letra más pequeña",
+                "labelTextEn": "Smaller text",
+                "onPressed": {
+                  "event": "font",
+                  "arg": "-1"
+                },
+                "enabled": false
+              },
+              {
+                "type": "IconButton",
+                "key": "prev",
+                "icon": "arrow_back",
+                "labelText": "Página anterior",
+                "labelTextEn": "Previous page",
+                "onPressed": {
+                  "event": "nav",
+                  "arg": "prev"
+                },
+                "enabled": true
+              },
+              {
+                "type": "IconButton",
+                "key": "next",
+                "icon": "arrow_forward",
+                "labelText": "Página siguiente",
+                "labelTextEn": "Next page",
+                "onPressed": {
+                  "event": "nav",
+                  "arg": "next"
+                },
+                "enabled": true
+              },
+              {
+                "type": "IconButton",
+                "key": "fontUp",
+                "icon": "add",
+                "labelText": "Letra más grande",
+                "labelTextEn": "Larger text",
+                "onPressed": {
+                  "event": "font",
+                  "arg": "1"
+                },
+                "enabled": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

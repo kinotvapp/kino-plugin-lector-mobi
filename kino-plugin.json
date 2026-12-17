@@ -1,0 +1,46 @@
+{
+  "id": "lector-mobi",
+  "name": "Lector de libros",
+  "version": "2.0.5",
+  "apiVersion": 35,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "Biblioteca de noche para leer libros .mobi y .epub sin DRM dentro de Kino: sigue leyendo, tu estante y clásicos en español por género, con búsqueda en Project Gutenberg y archive.org, portadas, tamaño de letra, marcadores y notas",
+  "author": "kinotvapp",
+  "hosts": [
+    "www.gutenberg.org",
+    "gutendex.com",
+    "archive.org",
+    "*.archive.org"
+  ],
+  "capabilities": [
+    "screen",
+    "storageLarge",
+    "files"
+  ],
+  "theme": {
+    "background": "#0E1A14",
+    "surface": "#17271F",
+    "accent": "#D4A94F",
+    "onAccent": "#241A05",
+    "highlight": "#F1EADB"
+  },
+  "screen": {
+    "label": "Lector de libros",
+    "labelEn": "Book reader",
+    "icon": "bookmark",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu",
+      "settings"
+    ],
+    "settingsButton": {
+      "label": "Abrir Lector de libros",
+      "labelEn": "Open Book reader"
+    }
+  },
+  "signature": {
+    "authorKey": "82b87b938e0a95b142467c815a8823cb54310a13a828c3c4c77b1eda43294ae6",
+    "value": "c01865f617dbdcf8ec0388f1038ee6cf562290d8c0ee5d7c0d99e24fef8f9a16f7c0f98458cbf927bebd4224a65f417c6417812e752f665c2b02bbecfd1c9a07"
+  }
+}

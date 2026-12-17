@@ -1,0 +1,59 @@
+{
+  "type": "Scaffold",
+  "onBack": "closeNote",
+  "appBar": {
+    "type": "AppBar",
+    "key": "barNote",
+    "mergeWithKinoBar": true,
+    "dense": true,
+    "title": "Nota",
+    "titleEn": "Note",
+    "leading": {
+      "type": "IconButton",
+      "key": "backNote",
+      "icon": "arrow_back",
+      "labelText": "Volver al libro",
+      "labelTextEn": "Back to the book",
+      "onPressed": "closeNote"
+    }
+  },
+  "body": {
+    "type": "SingleChildScrollView",
+    "key": "noteScroll",
+    "children": [
+      {
+        "type": "Column",
+        "key": "noteCol",
+        "padding": 16,
+        "gap": 12,
+        "children": [
+          {
+            "type": "text",
+            "key": "noteWhere",
+            "text": "Primer libro · Página 3 de 7",
+            "textEn": "Primer libro · Page 3 of 7",
+            "style": "caption",
+            "color": "muted"
+          },
+          {
+            "type": "TextField",
+            "key": "nt",
+            "labelText": "Tu nota",
+            "labelTextEn": "Your note",
+            "multiline": true,
+            "maxLength": 600,
+            "value": ""
+          },
+          {
+            "type": "button",
+            "key": "noteSave",
+            "label": "Guardar la nota",
+            "labelEn": "Save the note",
+            "variant": "primary",
+            "onTap": "noteSave"
+          }
+        ]
+      }
+    ]
+  }
+}

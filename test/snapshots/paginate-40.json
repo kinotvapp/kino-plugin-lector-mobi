@@ -1,0 +1,12 @@
+{
+  "pages": [
+    "\u0001Capítulo 1\n\nPrimer párrafo del libro.",
+    "Segundo párrafo & más.\n\n\u0001Capítulo 2",
+    "Otro párrafo."
+  ],
+  "starts": [
+    0,
+    2,
+    4
+  ]
+}

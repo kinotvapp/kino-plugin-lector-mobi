@@ -1,0 +1,47 @@
+{
+  "state": {
+    "tab": "mine",
+    "v": 1
+  },
+  "menu": {
+    "title": "Primer libro",
+    "items": [
+      {
+        "label": "Quitar de favoritos",
+        "labelEn": "Remove from favourites",
+        "icon": "star",
+        "onTap": {
+          "event": "favToggle",
+          "arg": "gb:1"
+        }
+      },
+      {
+        "label": "Categoría: Novela",
+        "labelEn": "Category: Novela",
+        "icon": "list",
+        "onTap": {
+          "event": "catMenu",
+          "arg": "gb:1"
+        }
+      },
+      {
+        "label": "Quitar el texto descargado",
+        "labelEn": "Remove the downloaded text",
+        "icon": "download",
+        "onTap": {
+          "event": "textDrop",
+          "arg": "gb:1"
+        }
+      },
+      {
+        "label": "Borrar de mi biblioteca",
+        "labelEn": "Delete from my library",
+        "icon": "delete",
+        "onTap": {
+          "event": "askDrop",
+          "arg": "gb:1"
+        }
+      }
+    ]
+  }
+}

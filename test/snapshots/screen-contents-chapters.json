@@ -1,0 +1,71 @@
+{
+  "type": "Scaffold",
+  "onBack": "closeToc",
+  "appBar": {
+    "type": "AppBar",
+    "key": "barToc",
+    "mergeWithKinoBar": true,
+    "dense": true,
+    "leading": {
+      "type": "IconButton",
+      "key": "backToc",
+      "icon": "arrow_back",
+      "labelText": "Volver al libro",
+      "labelTextEn": "Back to the book",
+      "onPressed": "closeToc"
+    },
+    "title": {
+      "type": "TabBar",
+      "key": "tocTabs",
+      "value": "chapters",
+      "onChanged": "tocTab",
+      "tabs": [
+        {
+          "value": "chapters",
+          "label": "Capítulos",
+          "labelEn": "Chapters"
+        },
+        {
+          "value": "marks",
+          "label": "Marcadores",
+          "labelEn": "Bookmarks"
+        },
+        {
+          "value": "notes",
+          "label": "Notas",
+          "labelEn": "Notes"
+        },
+        {
+          "value": "find",
+          "label": "Buscar",
+          "labelEn": "Search"
+        }
+      ]
+    }
+  },
+  "body": {
+    "type": "SingleChildScrollView",
+    "key": "tocScroll",
+    "children": [
+      {
+        "type": "Column",
+        "key": "tocColchapters",
+        "children": [
+          {
+            "type": "ListTile",
+            "key": "ch0",
+            "title": "Capítulo 1",
+            "titleEn": "Capítulo 1",
+            "subtitle": "Página 1 de 7",
+            "subtitleEn": "Page 1 of 7",
+            "dense": true,
+            "onTap": {
+              "event": "goP",
+              "arg": "0"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

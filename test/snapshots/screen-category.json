@@ -1,0 +1,44 @@
+{
+  "type": "Scaffold",
+  "onBack": "catBack",
+  "appBar": {
+    "type": "AppBar",
+    "key": "barCat",
+    "mergeWithKinoBar": true,
+    "dense": true,
+    "title": "Nueva categoría",
+    "titleEn": "New category",
+    "leading": {
+      "type": "IconButton",
+      "key": "backCat",
+      "icon": "arrow_back",
+      "labelText": "Volver",
+      "labelTextEn": "Back",
+      "onPressed": "catBack"
+    }
+  },
+  "body": {
+    "type": "Column",
+    "key": "catCol",
+    "padding": 16,
+    "gap": 12,
+    "children": [
+      {
+        "type": "TextField",
+        "key": "cn",
+        "labelText": "Nombre de la categoría",
+        "labelTextEn": "Category name",
+        "maxLength": 24,
+        "onSubmitted": "catSave"
+      },
+      {
+        "type": "button",
+        "key": "catSave",
+        "label": "Guardar y usar",
+        "labelEn": "Save and use",
+        "variant": "primary",
+        "onTap": "catSave"
+      }
+    ]
+  }
+}
